@@ -14,11 +14,6 @@ the real `PICK_FILE_TASK_SPEC §` where one exists. The app uses
 `useTaskInput`/`completeTask`/`cancelTask` and handles cancellation/absence —
 Done-spec ↔ code mapping checks out (dev-fs + MDX wired).
 
-## SDK-version skew (record only)
-
-Pins `@immediately-run/sdk` at **`0.8.1`** (fleet spread: `0.2.8` / `0.8.1` /
-`0.11.0` / `^0.12.0`). Coordinated bump owed; do not bump here.
-
 ## Vocabulary (Phase 2)
 
 No `kernel` / `principal`-as-grantee found in `src/`. `main.tsx` dev-only.
